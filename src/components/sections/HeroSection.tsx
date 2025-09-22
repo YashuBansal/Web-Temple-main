@@ -73,25 +73,25 @@ export function HeroSection() {
             </div>
 
             {/* Floating Cards */}
-            <div className="absolute -top-8 -left-6 w-32 h-24 bg-background card-glass p-4 animate-float">
+            <div className="absolute -top-8 -left-6 w-32 h-24 bg-surface card-glass p-4 animate-float">
               <div className="w-full h-full bg-primary rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-xl">Strategy</span>
               </div>
             </div>
 
-            <div className="absolute -top-8 -right-6 w-40 h-24 bg-background card-glass p-4 animate-float" style={{ animationDelay: '1s' }}>
+            <div className="absolute -top-8 -right-6 w-40 h-24 bg-surface card-glass p-4 animate-float" style={{ animationDelay: '1s' }}>
               <div className="w-full h-full bg-primary rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-lg">Technology</span>
               </div>
             </div>
 
-            <div className="absolute -bottom-8 -left-6 w-44 h-24 bg-background card-glass p-4 animate-float" style={{ animationDelay: '1s' }}>
+            <div className="absolute -bottom-8 -left-6 w-44 h-24 bg-surface card-glass p-4 animate-float" style={{ animationDelay: '1s' }}>
               <div className="w-full h-full bg-primary rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-xl">24/7 Support</span>
               </div>
             </div>
 
-            <div className="absolute -bottom-8 -right-6 w-32 h-24 bg-background card-glass p-4 animate-float" style={{ animationDelay: '2s' }}>
+            <div className="absolute -bottom-8 -right-6 w-32 h-24 bg-surface card-glass p-4 animate-float" style={{ animationDelay: '2s' }}>
               <div className="w-full h-full bg-primary rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-xl">Analysis</span>
               </div>
