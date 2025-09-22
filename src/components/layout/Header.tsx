@@ -51,10 +51,10 @@ export function Header() {
           <NavigationMenu>
             <NavigationMenuList className="space-x-6">
               <NavigationMenuItem>
-                <Link 
-                  to="/" 
+                <Link
+                  to="/"
                   className={`font-medium transition-colors hover:text-primary ${
-                    isActive('/') ? 'text-primary' : 'text-surface'
+                    isActive("/") ? "text-primary" : "text-surface"
                   }`}
                 >
                   Home
@@ -62,10 +62,10 @@ export function Header() {
               </NavigationMenuItem>
 
               <NavigationMenuItem>
-                <Link 
-                  to="/about" 
+                <Link
+                  to="/about"
                   className={`font-medium transition-colors hover:text-primary ${
-                    isActive('/about') ? 'text-primary' : 'text-surface'
+                    isActive("/about") ? "text-primary" : "text-surface"
                   }`}
                 >
                   About Us
@@ -138,10 +138,10 @@ export function Header() {
               </NavigationMenuItem> */}
 
               <NavigationMenuItem>
-                <Link 
-                  to="/contact" 
+                <Link
+                  to="/contact"
                   className={`font-medium transition-colors hover:text-primary ${
-                    isActive('/contact') ? 'text-primary' : 'text-surface'
+                    isActive("/contact") ? "text-primary" : "text-surface"
                   }`}
                 >
                   Contact Us
@@ -151,9 +151,7 @@ export function Header() {
           </NavigationMenu>
 
           <Button className="bg-primary hover:bg-surface">
-            <Link to="/blog">
-            Get Quote
-            </Link>
+            <Link to="/blog">Get Quote</Link>
           </Button>
         </div>
 
@@ -170,16 +168,16 @@ export function Header() {
       {isMenuOpen && (
         <div className="lg:hidden absolute top-full left-0 w-full bg-surface px-5 backdrop-blur-xl border-b border-border/50">
           <div className="container-custom py-3 space-y-1">
-            <Link 
-              to="/" 
+            <Link
+              to="/"
               className="block py-2 text-lg font-medium text-foreground hover:text-primary"
               onClick={() => setIsMenuOpen(false)}
             >
               Home
             </Link>
-            
-            <Link 
-              to="/about" 
+
+            <Link
+              to="/about"
               className="block py-2 text-lg font-medium text-foreground hover:text-primary"
               onClick={() => setIsMenuOpen(false)}
             >
@@ -189,13 +187,14 @@ export function Header() {
             <div>
               <button
                 onClick={() => setServicesOpen(!servicesOpen)}
-                className="flex items-center py-2 text-lg font-medium text-foreground">
-                  Services
-                  <ChevronDown
-                    className={`ml-1 h-4 w-4 transform transition-transform ${
-                      servicesOpen ? "rotate-180" : ""
-                    }`}
-                  />
+                className="flex items-center py-2 text-lg font-medium text-foreground"
+              >
+                Services
+                <ChevronDown
+                  className={`ml-1 h-4 w-4 transform transition-transform ${
+                    servicesOpen ? "rotate-180" : ""
+                  }`}
+                />
               </button>
               <AnimatePresence initial={false}>
                 {servicesOpen && (
@@ -206,59 +205,60 @@ export function Header() {
                     transition={{ duration: 0.3, ease: "easeInOut" }}
                     className="pl-4 space-y-2"
                   >
-                {services.map((service) => (
-                  <Link
-                    key={service.name}
-                    to={service.href}
-                    className="block py-1 text-muted-foreground hover:text-primary"
-                    onClick={() => {
-                      setIsMenuOpen(false);
-                      setServicesOpen(false);
-                    }}
-                  >
-                    {service.name}
-                  </Link>
-                ))}
-                </motion.div>
+                    {services.map((service) => (
+                      <Link
+                        key={service.name}
+                        to={service.href}
+                        className="block py-1 text-muted-foreground hover:text-primary"
+                        onClick={() => {
+                          setIsMenuOpen(false);
+                          setServicesOpen(false);
+                        }}
+                      >
+                        {service.name}
+                      </Link>
+                    ))}
+                  </motion.div>
                 )}
-                </AnimatePresence>
+              </AnimatePresence>
             </div>
 
             <div>
               <button
-              onClick={() => setResourcesOpen(!resourcesOpen)}
-              className="flex items-center py-2 text-lg font-medium text-foreground">
+                onClick={() => setResourcesOpen(!resourcesOpen)}
+                className="flex items-center py-2 text-lg font-medium text-foreground"
+              >
                 Hire Resources
                 <ChevronDown
-                    className={`ml-1 h-4 w-4 transform transition-transform ${
-                      resourcesOpen ? "rotate-180" : ""
-                    }`}
-                  />
-                </button>
-                <AnimatePresence initial={false}>
+                  className={`ml-1 h-4 w-4 transform transition-transform ${
+                    resourcesOpen ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+              <AnimatePresence initial={false}>
                 {resourcesOpen && (
-                <motion.div
+                  <motion.div
                     initial={{ height: 0, opacity: 0 }}
                     animate={{ height: "auto", opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3, ease: "easeInOut" }}
                     className="pl-4 space-y-2"
-                    >
-                    {resources.map((resource) => (
-                  <Link
-                    key={resource.name}
-                    to={resource.href}
-                    className="block py-1 text-muted-foreground hover:text-primary"
-                    onClick={() => {
-                      setIsMenuOpen(false);
-                      setResourcesOpen(false);
-                    }}
                   >
-                    {resource.name}
-                  </Link>
-                ))}
-              </motion.div>
-              )}
+                    {resources.map((resource) => (
+                      <Link
+                        key={resource.name}
+                        to={resource.href}
+                        className="block py-1 text-muted-foreground hover:text-primary"
+                        onClick={() => {
+                          setIsMenuOpen(false);
+                          setResourcesOpen(false);
+                        }}
+                      >
+                        {resource.name}
+                      </Link>
+                    ))}
+                  </motion.div>
+                )}
               </AnimatePresence>
             </div>
 
@@ -276,9 +276,9 @@ export function Header() {
             >
               Blog
             </Link> */}
-            
-            <Link 
-              to="/contact" 
+
+            <Link
+              to="/contact"
               className="block py-2 text-lg font-medium text-foreground hover:text-primary"
               onClick={() => setIsMenuOpen(false)}
             >
@@ -286,7 +286,7 @@ export function Header() {
             </Link>
 
             <Button className="bg-primary hover:bg-foreground hover:text-primary w-full mt-4">
-              Get Quote
+              Client Area
             </Button>
           </div>
         </div>
