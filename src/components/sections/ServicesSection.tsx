@@ -1,14 +1,7 @@
-import { Code, Smartphone, Palette, TrendingUp, Cloud, Bot } from "lucide-react";
+import { Code, Smartphone, Palette, TrendingUp, Cloud, Blocks, Bot } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const services = [
-  {
-    icon: Code,
-    title: "Web Development",
-    description: "Full-stack web applications with modern frameworks and scalable architecture.",
-    features: ["React & Next.js", "Node.js & Python", "Database Design", "API Development"],
-    color: "from-primary to-purple-600"
-  },
   {
     icon: Smartphone,
     title: "Mobile App Development",
@@ -17,25 +10,32 @@ const services = [
     color: "from-secondary to-cyan-400"
   },
   {
-    icon: Palette,
-    title: "UI/UX Design",
-    description: "User-centered design that combines aesthetics with functionality.",
-    features: ["User Research", "Wireframing", "Prototyping", "Design Systems"],
-    color: "from-accent to-pink-500"
+    icon: Code,
+    title: "Web Development",
+    description: "Full-stack web applications with modern frameworks and scalable architecture.",
+    features: ["React & Next.js", "Node.js & Python", "Database Design", "API Development"],
+    color: "from-primary to-purple-600"
   },
   {
     icon: TrendingUp,
-    title: "Digital Marketing",
+    title: "eCommerce Development",
     description: "Data-driven marketing strategies to grow your online presence.",
     features: ["SEO Optimization", "Social Media", "Content Marketing", "Analytics"],
     color: "from-green-500 to-emerald-600"
   },
   {
-    icon: Cloud,
-    title: "Cloud Solutions",
+    icon: Blocks,
+    title: "BlockChain Development",
     description: "Scalable cloud infrastructure and migration services.",
     features: ["AWS & Azure", "DevOps", "Microservices", "Container Solutions"],
     color: "from-blue-500 to-indigo-600"
+  },
+  {
+    icon: Palette,
+    title: "UI/UX Design",
+    description: "User-centered design that combines aesthetics with functionality.",
+    features: ["User Research", "Wireframing", "Prototyping", "Design Systems"],
+    color: "from-accent to-pink-500"
   },
   {
     icon: Bot,
